@@ -1,0 +1,17 @@
+# Backup versions — keep local, never commit
+*.backup.html
+
+# Local dev servers — not needed once deployed
+serve.rb
+server.py
+
+# Local Claude tooling
+.claude/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Vercel build artifacts (created by `vercel` CLI)
+.vercel/

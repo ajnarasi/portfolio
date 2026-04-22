@@ -1,0 +1,17 @@
+# Backup versions — never deploy
+portfolio.v1.backup.html
+portfolio.v2.backup.html
+portfolio.v3.backup.html
+*.backup.html
+
+# Local dev servers
+serve.rb
+server.py
+
+# Local Claude tooling
+.claude
+
+# OS / editor cruft
+.DS_Store
+.vscode
+.idea
